@@ -1,2 +1,2 @@
 # landing_page
-A website landing page using HTML &amp; CSS
+A website landing page using HTML & CSS
