@@ -31,11 +31,10 @@ header{
     font-size: 18px;
     text-decoration: none;
 }
-main section{
+#hero{
     background-color: #1F2937;
 }
 #hero-section{
-    height: 45vh;
     display: flex;
     max-width: 1200px;
     margin: auto;
@@ -44,7 +43,7 @@ main section{
     gap: 30px; 
     padding-left: 24px;
     padding-right: 24px;
-    padding-bottom: 40px;
+    padding-bottom: 120px;
 
 }
 #hero-text-section h1{
@@ -66,7 +65,6 @@ main section{
     font-weight: bold;
     font-size:medium;
     border-radius: 12px;
-    text-align: center;
 }
 #hero-text-section{
      flex:1;
@@ -77,5 +75,95 @@ main section{
     height: auto;
     object-fit: cover;
     height: 250px;
+}
+.information-section{
+    background-color: #F9FAF8;
+}
+h2{
+    font-size: 36px;
+    color: #1F2937;
+    font-weight: 900;
+    text-align: center;
+    margin: 60px;
+}
+.illustration-section{
+    display: flex;
+    flex-direction: row;
+    justify-content: center;
+    max-width: 80%;
+    margin: auto;
+    gap: 30px;
+    flex-wrap: wrap;
+    padding-bottom: 80px;
+}
+.illustration-image{
+    border-radius: 8px;
+    min-width: 0;
+    flex: 0 1 200px;
     
+}
+.illustration-image img{
+    display: block;
+    border: 3px solid #3882F6;
+    border-radius: 8px;
+    object-fit: cover;
+    box-sizing: border-box;
+    width: 100%;
+    aspect-ratio: 1 / 1;
+}
+.illustration-image p{
+    font-size: 18px;
+    color:#1F2937;
+}
+.quote-section{
+    background-color: #E5E7EB;
+    padding-bottom: 80px;
+}
+.quote-div{
+    max-width: 50vw;
+    margin: auto;
+    text-align: right;
+}
+.quote-section p{
+    font-size: 36px;
+    font-weight: 300;
+    color:#1F2937;
+    font-style: italic;
+    text-align: center;
+    padding-top: 120px;
+}
+strong{
+    color: black;
+    font-weight: 500;
+    font-size: 36px;
+}
+.sign-up{
+    background-color:#F9FAF8;
+    padding: 80px;
+}
+.sign-up-div{
+    background-color: #3882F6;
+    border-radius: 4px;
+    max-width: 80%;
+    margin: auto;
+    display: flex;
+    justify-content: space-evenly;
+    align-items: center;
+}
+h3{
+    color:#F9FAF8;
+    font-size: 24px;
+}
+.left p{
+    color:#E5E7EB;
+}
+.right button{
+    background-color:#3882F6;
+    border: 2px solid white;
+    width: 130px;
+    height: 40px;
+    color: white;
+    font-weight: bold;
+    font-size:medium;
+    border-radius: 12px;
 }
