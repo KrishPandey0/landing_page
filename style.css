@@ -167,3 +167,14 @@ h3{
     font-size:medium;
     border-radius: 12px;
 }
+footer{
+    background-color:#1F2937;
+    margin: 0;
+}
+footer p{
+    font-size: 18px;
+    color:#F9FAF8;
+    text-align: center;
+    padding: 40px;
+    margin:0;
+}
